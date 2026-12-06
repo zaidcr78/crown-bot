@@ -41,8 +41,8 @@ main,footer,.nav{position:relative;z-index:1}
 .row em{font-style:normal;color:var(--gold);font-weight:700}
 .chips{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
 .chips i{font-style:normal;padding:6px 14px;border-radius:8px;background:#4752c4;color:#fff;font-size:.85rem}
-.chips i.on{animation:pulse 2s infinite}
-@keyframes pulse{50%{box-shadow:0 0 0 6px rgba(71,82,196,.35)}}
+.chips i{transition:box-shadow .35s,transform .35s,background .35s}
+.chips i.on{background:#5865f2;transform:scale(1.07);box-shadow:0 0 0 5px rgba(88,101,242,.4),0 0 22px rgba(88,101,242,.7)}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:20px;max-width:900px;margin:0 auto;padding:30px 5vw;border-block:1px solid var(--line);text-align:center}
 .stats b{display:block;font-family:Cinzel,serif;font-size:2.6rem;color:var(--gold)}.stats span{color:var(--mut)}
 .sec{max-width:1150px;margin:0 auto;padding:110px 5vw 20px;text-align:center}
