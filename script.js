@@ -40,3 +40,15 @@ for (let i = 0; i < N; i++) P.push({ x: Math.random() * W, y: Math.random() * H,
   }
   requestAnimationFrame(loop);
 })();
+
+// إضاءة واحدة تنتقل بين الخيارات 1 ثم 2 ثم 3 ثم 4
+(() => {
+  const chips = document.querySelectorAll(".chips i");
+  if (!chips.length) return;
+  let k = 0;
+  const step = () => {
+    chips.forEach(c => c.classList.remove("on"));
+    setTimeout(() => { chips[k].classList.add("on"); k = (k + 1) % chips.length; }, 350);
+  };
+  step(); setInterval(step, 1600);
+})();
